@@ -1,18 +1,11 @@
-### Hey there! 👋 I'm Hasif Azad
+# Hi there 👋
 
-A **curious coder**, **tech educator**, and **hardware tinkerer** on a mission to build meaningful things and share what I learn along the way.
+I'm a software developer who enjoys building practical applications and learning new technologies. I like solving problems, exploring different programming languages and frameworks, and continuously improving my skills.
 
-🚀 Currently working as a **Full-Stack JavaScript Developer & Trainer at Futura Labs Technologies**, where I train aspiring developers and build real-world web applications.
+I'm interested in software development, creating tools that make everyday tasks easier and teaching techonology. I'm always looking for opportunities to learn, collaborate, and build meaningful projects.
 
-🛠️ On the side, I'm developing a **Learning Management System (LMS)** to streamline learning experiences.
+Thanks for stopping by my profile!
 
-💡 I recently had the amazing opportunity to mentor at **TinkHer — one of Kerala’s largest women-only hackathons organized by TinkerHub!**
-
-⚡ I’m also passionate about bridging the gap between hardware and software. I love experimenting with microcontrollers and exploring how the physical world interacts with code.
-
-📚 Outside of tech, I’m deeply interested in **history**, **geography**, and learning how humans and civilizations evolved. I believe understanding the past helps shape the future — in code and in life.
-
-🔢 I'm also really good at mathematics and enjoy applying mathematical concepts to problem-solving, whether in coding, algorithms, or everyday challenges.
 
 ---
 
@@ -40,8 +33,7 @@ A **curious coder**, **tech educator**, and **hardware tinkerer** on a mission t
 
 ### ✨ Let’s Connect
 
-📫 Email: **hasifazad@gmail.com**  
-💬 I love writing clean, scalable code and helping others grow — teaching is not just what I do, it’s what I love.
+Email: **hasifazad@gmail.com**
 
 ---
 

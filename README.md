@@ -1,10 +1,6 @@
 # Hi there 👋
 
-I'm a software developer who enjoys building practical applications and learning new technologies. I like solving problems, exploring different programming languages and frameworks, and continuously improving my skills.
-
-I'm interested in software development, creating tools that make everyday tasks easier and teaching techonology. I'm always looking for opportunities to learn, collaborate, and build meaningful projects.
-
-Thanks for stopping by my profile!
+I am a pragmatic software engineer who enjoys understanding problems, designing systems, and building solutions around what the business and clients actually need. I work with available tools and technologies, making the most of existing systems and resources while staying within real-world constraints. I write custom code, build integrations, or implement existing solutions depending on what the problem demands. I don't believe in overengineering or adding complexity for the sake of it. I prefer simple, practical, and maintainable solutions that get the job done.
 
 
 ---
